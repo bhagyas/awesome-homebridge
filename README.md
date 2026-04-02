@@ -12,8 +12,16 @@ Curated list of resources for Homebridge setup
 ### Lights
 
 ### Switches
+- [SmartRent](https://github.com/BitWise-0x/homebridge-smartrent#readme) - SmartRent locks, thermostats, leak sensors, motion sensors, and switches with real-time WebSocket updates.
 
 ### Sensors
+- [SmartRent](https://github.com/BitWise-0x/homebridge-smartrent#readme) - SmartRent leak and motion sensors with battery monitoring and low-battery alerts.
+
+### Cameras
+- [Blink Security](https://github.com/BitWise-0x/homebridge-blink-security#readme) - Blink cameras, doorbells, and sirens with live streaming, arm/disarm, and motion detection.
+
+### Smart Doorbells
+- [Blink Security](https://github.com/BitWise-0x/homebridge-blink-security#readme) - Blink video doorbell with press notifications and live view.
 
 ### Configuration Editors
 
